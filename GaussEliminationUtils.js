@@ -57,7 +57,7 @@ export function buildIdentityMatrix(n) {
 }
 
 
-export function augmentMatrices(A, B) {
+export function augmentMatrix(A, B) {
     return A.map((row, i) => [...row, ...B[i]]);
 }
 
