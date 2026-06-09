@@ -17,6 +17,7 @@ export default function matInverse(A){
         let pivotRow = findPivotRow(Aug,col,col);
 
         if(pivotRow===-1){
+            throw new Error("Not possible")
             return null;
         }
 
@@ -43,12 +44,24 @@ export default function matInverse(A){
 }
 
 
-let A = [
-    [2,1],
-    [5,3],
-];
+// let A = [
+//     [2,1],
+//     [5,3],
+// ];
 
-let inv = matInverse(A);
-console.log(inv);
+// console.log("==================Main Matrix==================");
+// for(let i = 0 ; i < A.length ; i++){
+//     console.log(A[i]);
+// }
 
-matMul(A,inv);
+// let inv = matInverse(A);
+// console.log("==================Inverse Matrix==================");
+// for(let i = 0 ; i < inv.length ; i++){
+//     console.log(inv[i]);
+// }
+
+// console.log("================== A * A(-1) ==================");
+// const identity = matMul(A,inv);
+// for(let i = 0 ; i < identity.length ; i++){
+//     console.log(identity[i]);
+// }

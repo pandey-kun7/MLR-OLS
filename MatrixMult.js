@@ -23,7 +23,7 @@ export default function matMul(A,B){
         C.push(row_i);
     }
 
-    console.log(C);
+    // console.log(C);
 
     return C;
 
